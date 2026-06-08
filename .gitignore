@@ -1,0 +1,16 @@
+*.zip
+*.env
+license.env
+logs/
+state/
+config/
+dist/
+*.log
+*.sqlite
+*.db
+__pycache__/
+.DS_Store
+Thumbs.db
+id_rsa
+id_ed25519
+authorized_keys

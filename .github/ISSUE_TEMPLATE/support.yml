@@ -1,0 +1,34 @@
+name: CopyBot support
+description: Public support request with private data removed.
+title: "[Support]: "
+labels: ["support"]
+body:
+  - type: markdown
+    attributes:
+      value: "Do not post private keys, seed phrases, license keys, `.env` files, or full debug bundles."
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      placeholder: "Example: v3.0.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Mode
+      options: ["paper", "dry", "live", "not sure"]
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: OS or VPS
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+    validations:
+      required: true
